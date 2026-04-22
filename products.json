@@ -1,0 +1,17 @@
+{
+  "krishna": {
+    "name": "Krishna Dress",
+    "available": true,
+    "link": "https://yourwebsite.com/krishna"
+  },
+  "spiderman": {
+    "name": "Spiderman Costume",
+    "available": false,
+    "link": ""
+  },
+  "saree": {
+    "name": "Navratri Saree",
+    "available": true,
+    "link": "https://yourwebsite.com/saree"
+  }
+}
